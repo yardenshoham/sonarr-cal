@@ -1,0 +1,447 @@
+BEGIN:VCALENDAR
+NAME:Sonarr TV Schedule
+PRODID:-//github.com/ical-org/ical.net//NONSGML ical.net 4.0//EN
+VERSION:2.0
+X-WR-CALNAME:Sonarr TV Schedule
+BEGIN:VEVENT
+CATEGORIES:HBO
+DESCRIPTION:Amid magical celebrations that "You-Know-Who" is dead\, baby o
+ rphan Harry is placed with his relatives\, the Dursleys. Ten years later\
+ , Uncle Vernon goes to great lengths to prevent Harry from receiving a my
+ sterious letter.
+DTEND:20261226T020000Z
+DTSTAMP:20270102T040002Z
+DTSTART:20261226T010000Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Harry Potter - 1x01 - The Boy Who Lived
+UID:NzbDrone_episode_18733
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:HBO
+DESCRIPTION:After a visit with Hagrid to Diagon Alley\, Harry makes fast f
+ riends with Ron aboard the Hogwarts Express\, while Hermione helps Nevill
+ e.
+DTEND:20261226T030000Z
+DTSTAMP:20270102T040002Z
+DTSTART:20261226T020000Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Harry Potter - 1x02 - The Sorting Hat
+UID:NzbDrone_episode_21751
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Paramount+ with Showtime
+DESCRIPTION:Tawny Cypress\, who plays Adult Taissa on Yellowjackets\, sits
+  down with host Trixie Mattel to talk about being a gamer\, hugging her f
+ anbase\, and her thoughts on the meaning of the symbol.
+DTEND:20261227T025700Z
+DTSTAMP:20270102T040002Z
+DTSTART:20261227T020000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Yellowjackets - 0x06 - Tawny Cypress on the Symbol | Yellowjackets
+ : Homecoming
+UID:NzbDrone_episode_22309
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Paramount+ with Showtime
+DESCRIPTION:Nobody minds their own business anymore\, yet far across the d
+ istance and spaces between\, Van comes to show she goes on. Tai's politic
+ s start to get in the way of things\, and neighborhood shenanigans force 
+ Shauna to confront a new type of restraint.
+DTEND:20261228T025700Z
+DTSTAMP:20270102T040002Z
+DTSTART:20261228T020000Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Yellowjackets - 4x06 - Other Ty
+UID:NzbDrone_episode_22033
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Prime Video
+DESCRIPTION:It's a battle on the water as teams scramble to blast each oth
+ er's ships out of the ocean. The last team standing decides who goes home
+  for good\, but the deadliest shot of the day might come from within: a s
+ ecret $1\,000\,000 offer that tests the loyalty of every team captain. Wh
+ o will sink their own ship and send their entire team down with it?
+DTEND:20261230T085400Z
+DTSTAMP:20270102T040002Z
+DTSTART:20261230T080000Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Beast Games - 3x06 - Last Ship Standing
+UID:NzbDrone_episode_22234
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Prime Video
+DESCRIPTION:A test of memory\, precision\, and laser focus determines who 
+ advances to the Top 10 as one player risks it all to survive. Then\, Beas
+ t City plunges into chaos as the $1\,000\,000 Split or Steal returns with
+  an emotional twist that turns the game upside down.
+DTEND:20261230T094800Z
+DTSTAMP:20270102T040002Z
+DTSTART:20261230T085400Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Beast Games - 3x07 - One Drop From Elimination
+UID:NzbDrone_episode_22235
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:BBC One
+DESCRIPTION:Over ten years have passed since Dr Gemma Foster’s 'perfect ma
+ rriage' shattered into pieces. As her wedding day fast approaches\, a fre
+ sh start is on the horizon.
+DTEND:20270101T215700Z
+DTSTAMP:20270102T040002Z
+DTSTART:20270101T210000Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Doctor Foster - 3x01 - Episode 1
+UID:NzbDrone_episode_22261
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:BBC One
+DESCRIPTION:Reeling from the fallout of her wedding\, Gemma’s nearest and 
+ dearest rush to her side. But she knows she’s been betrayed. Are they all
+  what they seem?
+DTEND:20270103T215700Z
+DTSTAMP:20270102T040002Z
+DTSTART:20270103T210000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Doctor Foster - 3x02 - Episode 2
+UID:NzbDrone_episode_22262
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:HBO
+DTEND:20270104T020000Z
+DTSTAMP:20270102T040002Z
+DTSTART:20270104T010000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Harry Potter - 1x03 - The Midnight Duel
+UID:NzbDrone_episode_21752
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Paramount+ with Showtime
+DESCRIPTION:Welcome to The Beehive\, where a fresh start puts confessions 
+ back on the menu. Today's specials include trip advisories for a departin
+ g comrade\, Shauna and Tai partying up as punks in the beerlight\, and a 
+ come-to-treesus moment for Geraldine & Misty.
+DTEND:20270104T025700Z
+DTSTAMP:20270102T040002Z
+DTSTART:20270104T020000Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Yellowjackets - 4x07 - Oops! All Berries
+UID:NzbDrone_episode_22034
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:NBC
+DESCRIPTION:A legendary music producer takes Brina under his wing\, but an
+  old obsession of Tobin's threatens to get in the way. Monica and her new
+  boyfriend try to spend a romantic day together.
+DTEND:20270105T015200Z
+DTSTAMP:20270102T040002Z
+DTSTART:20270105T013000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:The Fall and Rise of Reggie Dinkins - 2x08 - Now We're Doing This
+UID:NzbDrone_episode_22164
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Prime Video
+DTEND:20270106T085400Z
+DTSTAMP:20270102T040002Z
+DTSTART:20270106T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Beast Games - 3x08 - Split $1\,000\,000 or Steal It All?
+UID:NzbDrone_episode_22236
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Prime Video
+DTEND:20270106T094800Z
+DTSTAMP:20270102T040002Z
+DTSTART:20270106T085400Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Beast Games - 3x09 - Bribe Your Way to Rome
+UID:NzbDrone_episode_22237
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:HBO Max
+DTEND:20270108T024800Z
+DTSTAMP:20270102T040002Z
+DTSTART:20270108T020000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:The Pitt - 3x01 - 6:00 A.M.
+UID:NzbDrone_episode_22214
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:BBC One
+DESCRIPTION:Determined to get her life back on track\, Gemma searches for 
+ answers. But an unexpected discovery forces her to confront just how deep
+  the betrayal really goes.
+DTEND:20270110T215700Z
+DTSTAMP:20270102T040002Z
+DTSTART:20270110T210000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Doctor Foster - 3x03 - Episode 3
+UID:NzbDrone_episode_22263
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:HBO
+DTEND:20270111T020000Z
+DTSTAMP:20270102T040002Z
+DTSTART:20270111T010000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Harry Potter - 1x04 - Halloween
+UID:NzbDrone_episode_21753
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Paramount+ with Showtime
+DESCRIPTION:Fed up with who said what to whom\, and to whom those whats we
+ re said\, Misty and Nat stop being polite and start getting real. Real su
+ spicious\, that is. Meanwhile Lot sits alone in a boggy marsh\, totally m
+ otionless except for her heart.
+DTEND:20270111T025700Z
+DTSTAMP:20270102T040002Z
+DTSTART:20270111T020000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Yellowjackets - 4x08 - Gestalt
+UID:NzbDrone_episode_22035
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:NBC
+DESCRIPTION:Reggie is seduced by the retiree lifestyle after befriending a
+ n elderly neighbor. Tobin has an unexpected reunion as the family gathers
+  for Carmelo's college acceptance day\,
+DTEND:20270112T015200Z
+DTSTAMP:20270102T040002Z
+DTSTART:20270112T013000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:The Fall and Rise of Reggie Dinkins - 2x09 - Mannequin Tea Party
+UID:NzbDrone_episode_22165
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:NBC
+DESCRIPTION:A new ally offers Reggie a path back to stardom. Rusty struggl
+ es to prevent anything from changing ever. Tobin has to make an unexpecte
+ d choice in his love life.
+DTEND:20270112T021400Z
+DTSTAMP:20270102T040002Z
+DTSTART:20270112T015200Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:The Fall and Rise of Reggie Dinkins - 2x10 - Drama Drama Drama Dra
+ ma
+UID:NzbDrone_episode_22166
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Disney+
+DTEND:20270113T082800Z
+DTSTAMP:20270102T040002Z
+DTSTART:20270113T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Your Friendly Neighborhood Spider-Man - 2x01 - TBA
+UID:NzbDrone_episode_22107
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Prime Video
+DTEND:20270113T085400Z
+DTSTAMP:20270102T040002Z
+DTSTART:20270113T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Beast Games - 3x10 - Last Nation Standing Wins $5\,000\,000
+UID:NzbDrone_episode_22238
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:ABC (US)
+DTEND:20270114T015100Z
+DTSTAMP:20270102T040002Z
+DTSTART:20270114T013000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Abbott Elementary - 6x09 - Viral
+UID:NzbDrone_episode_22195
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Netflix
+DTEND:20270114T085500Z
+DTSTAMP:20270102T040002Z
+DTSTART:20270114T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:3 Body Problem - 2x01 - TBA
+UID:NzbDrone_episode_22197
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Netflix
+DTEND:20270114T085500Z
+DTSTAMP:20270102T040002Z
+DTSTART:20270114T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:3 Body Problem - 2x02 - TBA
+UID:NzbDrone_episode_22198
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Netflix
+DTEND:20270114T085500Z
+DTSTAMP:20270102T040002Z
+DTSTART:20270114T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:3 Body Problem - 2x03 - TBA
+UID:NzbDrone_episode_22199
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Netflix
+DTEND:20270114T085500Z
+DTSTAMP:20270102T040002Z
+DTSTART:20270114T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:3 Body Problem - 2x04 - TBA
+UID:NzbDrone_episode_22200
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Netflix
+DTEND:20270114T085500Z
+DTSTAMP:20270102T040002Z
+DTSTART:20270114T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:3 Body Problem - 2x05 - TBA
+UID:NzbDrone_episode_22201
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Netflix
+DTEND:20270114T085500Z
+DTSTAMP:20270102T040002Z
+DTSTART:20270114T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:3 Body Problem - 2x06 - TBA
+UID:NzbDrone_episode_22202
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:HBO Max
+DTEND:20270115T024800Z
+DTSTAMP:20270102T040002Z
+DTSTART:20270115T020000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:The Pitt - 3x02 - 7:00 A.M.
+UID:NzbDrone_episode_22215
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:HBO
+DTEND:20270118T020000Z
+DTSTAMP:20270102T040002Z
+DTSTART:20270118T010000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Harry Potter - 1x05 - Quidditch
+UID:NzbDrone_episode_21754
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Paramount+ with Showtime
+DTEND:20270118T025700Z
+DTSTAMP:20270102T040002Z
+DTSTART:20270118T020000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Yellowjackets - 4x09 - Re-Wilding
+UID:NzbDrone_episode_22130
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Disney+
+DTEND:20270120T082800Z
+DTSTAMP:20270102T040002Z
+DTSTART:20270120T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Your Friendly Neighborhood Spider-Man - 2x02 - TBA
+UID:NzbDrone_episode_22277
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:ABC (US)
+DTEND:20270121T015100Z
+DTSTAMP:20270102T040002Z
+DTSTART:20270121T013000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Abbott Elementary - 6x10 - Snow Day
+UID:NzbDrone_episode_22266
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:HBO Max
+DTEND:20270122T024800Z
+DTSTAMP:20270102T040002Z
+DTSTART:20270122T020000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:The Pitt - 3x03 - 8:00 A.M.
+UID:NzbDrone_episode_22216
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:HBO
+DTEND:20270125T020000Z
+DTSTAMP:20270102T040002Z
+DTSTART:20270125T010000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Harry Potter - 1x06 - TBA
+UID:NzbDrone_episode_21755
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Paramount+ with Showtime
+DTEND:20270125T025700Z
+DTSTAMP:20270102T040002Z
+DTSTART:20270125T020000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Yellowjackets - 4x10 - The Final Reckoning
+UID:NzbDrone_episode_22131
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Disney+
+DTEND:20270127T082800Z
+DTSTAMP:20270102T040002Z
+DTSTART:20270127T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Your Friendly Neighborhood Spider-Man - 2x03 - TBA
+UID:NzbDrone_episode_22278
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:ABC (US)
+DTEND:20270128T015100Z
+DTSTAMP:20270102T040002Z
+DTSTART:20270128T013000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Abbott Elementary - 6x11 - In-Service Day
+UID:NzbDrone_episode_22267
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:HBO Max
+DTEND:20270129T024800Z
+DTSTAMP:20270102T040002Z
+DTSTART:20270129T020000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:The Pitt - 3x04 - 9:00 A.M.
+UID:NzbDrone_episode_22217
+END:VEVENT
+END:VCALENDAR
