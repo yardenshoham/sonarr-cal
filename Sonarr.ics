@@ -1,0 +1,353 @@
+BEGIN:VCALENDAR
+NAME:Sonarr TV Schedule
+PRODID:-//github.com/ical-org/ical.net//NONSGML ical.net 4.0//EN
+VERSION:2.0
+X-WR-CALNAME:Sonarr TV Schedule
+BEGIN:VEVENT
+CATEGORIES:Paramount+ with Showtime
+DESCRIPTION:Host Trixie Mattel is joined by Nia Sondaya who portrays Teen 
+ Akilah on Yellowjackets. Nia discusses the ups and downs of working with 
+ animals on set\, keeping secrets\, and reveals who she'd like to share a 
+ scene with (despite timelines).
+DTEND:20261129T025700Z
+DTSTAMP:20261205T040001Z
+DTSTART:20261129T020000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Yellowjackets - 0x02 - We Didn't Eat The Baby | Yellowjackets: Hom
+ ecoming
+UID:NzbDrone_episode_22240
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Paramount+ with Showtime
+DESCRIPTION:Here we see that Natalie's return from walking in the spiderwe
+ bs isn't the salvation it once seemed\, especially for Shauna. With new n
+ eighbors\, a change in leadership\, and the pressures of society all bear
+ ing down\, you better light your candles.
+DTEND:20261130T025700Z
+DTSTAMP:20261205T040001Z
+DTSTART:20261130T020000Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Yellowjackets - 4x02 - Human Interest
+UID:NzbDrone_episode_21202
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:ABC (US)
+DESCRIPTION:J.D. welcomes a familiar face back to the hospital\, while Ell
+ iot tries to manage her stress. Meanwhile\, Turk hits the basketball cour
+ t with Blake\, only to find his age is catching up with him.
+DTEND:20261203T012100Z
+DTSTAMP:20261205T040001Z
+DTSTART:20261203T010000Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Scrubs (2026) - 2x09 - My Worthless Peon
+UID:NzbDrone_episode_22128
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:ABC (US)
+DESCRIPTION:The Abbott Elementary staff chaperones the step team on a memo
+ rable trip to Disneyland Resort.
+DTEND:20261203T015100Z
+DTSTAMP:20261205T040001Z
+DTSTART:20261203T013000Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Abbott Elementary - 6x07 - One Hundred
+UID:NzbDrone_episode_22138
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Paramount+ with Showtime
+DESCRIPTION:Ate already? Good\, because the official '96 Yellowjackets mem
+ orial service is now in session.
+DTEND:20261207T025700Z
+DTSTAMP:20261205T040001Z
+DTSTART:20261207T020000Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Yellowjackets - 4x03 - She's Made of Iron\, Sir
+UID:NzbDrone_episode_21203
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:NBC
+DESCRIPTION:The Dinkins and the Basmatis team up to break up Carmelo and D
+ elilah's relationship\, while Arthur faces an unexpected rival.
+DTEND:20261208T015200Z
+DTSTAMP:20261205T040001Z
+DTSTART:20261208T013000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:The Fall and Rise of Reggie Dinkins - 2x05 - A Glove Full of Puddi
+ ng
+UID:NzbDrone_episode_22161
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:ABC (US)
+DESCRIPTION:Over Christmas\, J.D. and Dr. Cox work together on a tricky ca
+ se. Meanwhile\, Elliot manages an ER overflowing with patients and a surp
+ rising amount of holiday cheer.
+DTEND:20261210T012100Z
+DTSTAMP:20261205T040001Z
+DTSTART:20261210T010000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Scrubs (2026) - 2x10 - My Wonderful Life
+UID:NzbDrone_episode_22129
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:ABC (US)
+DESCRIPTION:Jacob's parents visit for the holidays\, while Barbara contend
+ s with some of her students falling behind.
+DTEND:20261210T015100Z
+DTSTAMP:20261205T040001Z
+DTSTART:20261210T013000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Abbott Elementary - 6x08 - Parents
+UID:NzbDrone_episode_22139
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Paramount+ with Showtime
+DESCRIPTION:You better bring your a-game tonight\, because DJ Nietzsche is
+  in the house at Wiskayok's most existential karaoke joint. Meanwhile\, M
+ isty attends a dinner party\, and Natalie tries walking a straighter edge
+ .
+DTEND:20261214T025700Z
+DTSTAMP:20261205T040001Z
+DTSTART:20261214T020000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Yellowjackets - 4x04 - Burnout
+UID:NzbDrone_episode_22031
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:NBC
+DESCRIPTION:Reggie must dig deep into the past to prove once and for all t
+ hat he never cheated on Monica. Rusty takes on the role of nurse for an i
+ njured Tobin.
+DTEND:20261215T015200Z
+DTSTAMP:20261205T040001Z
+DTSTART:20261215T013000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:The Fall and Rise of Reggie Dinkins - 2x06 - Reggie Finally Kills 
+ Dracula
+UID:NzbDrone_episode_22162
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Prime Video
+DESCRIPTION:Episode 1
+DTEND:20261216T085500Z
+DTSTAMP:20261205T040001Z
+DTSTART:20261216T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Beast Games - 3x01 - Episode 1
+UID:NzbDrone_episode_22229
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Prime Video
+DESCRIPTION:Episode 2
+DTEND:20261216T095000Z
+DTSTAMP:20261205T040001Z
+DTSTART:20261216T085500Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Beast Games - 3x02 - Episode 2
+UID:NzbDrone_episode_22230
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Prime Video
+DESCRIPTION:Episode 3
+DTEND:20261216T104500Z
+DTSTAMP:20261205T040001Z
+DTSTART:20261216T095000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Beast Games - 3x03 - Episode 3
+UID:NzbDrone_episode_22231
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Peacock
+DTEND:20261217T080000Z
+DTSTAMP:20261205T040001Z
+DTSTART:20261217T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:TED: The Animated Series - 1x01 - You Say You Want a Revolution
+UID:NzbDrone_episode_21129
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Peacock
+DTEND:20261217T080000Z
+DTSTAMP:20261205T040001Z
+DTSTART:20261217T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:TED: The Animated Series - 1x02 - The Jerk
+UID:NzbDrone_episode_22041
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Peacock
+DTEND:20261217T080000Z
+DTSTAMP:20261205T040001Z
+DTSTART:20261217T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:TED: The Animated Series - 1x03 - A Star Is Burped
+UID:NzbDrone_episode_22042
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Peacock
+DTEND:20261217T080000Z
+DTSTAMP:20261205T040001Z
+DTSTART:20261217T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:TED: The Animated Series - 1x04 - Dad Weed
+UID:NzbDrone_episode_22043
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Peacock
+DTEND:20261217T080000Z
+DTSTAMP:20261205T040001Z
+DTSTART:20261217T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:TED: The Animated Series - 1x05 - The Full Teddy
+UID:NzbDrone_episode_22044
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Peacock
+DTEND:20261217T080000Z
+DTSTAMP:20261205T040001Z
+DTSTART:20261217T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:TED: The Animated Series - 1x06 - A Very Bennett Thanksgiving
+UID:NzbDrone_episode_22045
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Peacock
+DTEND:20261217T080000Z
+DTSTAMP:20261205T040001Z
+DTSTART:20261217T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:TED: The Animated Series - 1x07 - Cookie Monsters
+UID:NzbDrone_episode_22046
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Peacock
+DTEND:20261217T080000Z
+DTSTAMP:20261205T040001Z
+DTSTART:20261217T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:TED: The Animated Series - 1x08 - Beary Christmas
+UID:NzbDrone_episode_22047
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Paramount+ with Showtime
+DESCRIPTION:The Yellowjackets return to high school and learn to put the '
+ u' in 'trauma.' Gen worries that the gods will not save them. Misty tries
+  making friends and winning hearts while Geraldine comes along for a ride
+  to re-up on the connect.
+DTEND:20261221T025700Z
+DTSTAMP:20261205T040001Z
+DTSTART:20261221T020000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Yellowjackets - 4x05 - Feed on the Weak
+UID:NzbDrone_episode_22032
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:NBC
+DESCRIPTION:Monica signs a challenging new client. Reggie pursues his drea
+ m of a broadcasting career. Brina and Rusty take on the neighborhood home
+ owners association.
+DTEND:20261222T015200Z
+DTSTAMP:20261205T040001Z
+DTSTART:20261222T013000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:The Fall and Rise of Reggie Dinkins - 2x07 - A Spaceship Full of G
+ old
+UID:NzbDrone_episode_22163
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Prime Video
+DESCRIPTION:Episode 4
+DTEND:20261223T085500Z
+DTSTAMP:20261205T040001Z
+DTSTART:20261223T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Beast Games - 3x04 - Episode 4
+UID:NzbDrone_episode_22232
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Prime Video
+DESCRIPTION:Episode 5
+DTEND:20261223T095000Z
+DTSTAMP:20261205T040001Z
+DTSTART:20261223T085500Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Beast Games - 3x05 - Episode 5
+UID:NzbDrone_episode_22233
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:HBO
+DTEND:20261225T050000Z
+DTSTAMP:20261205T040001Z
+DTSTART:20261225T050000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Harry Potter - 1x01 - The Boy Who Lived
+UID:NzbDrone_episode_18733
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:HBO
+DTEND:20261225T050000Z
+DTSTAMP:20261205T040001Z
+DTSTART:20261225T050000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Harry Potter - 1x02 - TBA
+UID:NzbDrone_episode_21751
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Paramount+ with Showtime
+DTEND:20261228T025700Z
+DTSTAMP:20261205T040001Z
+DTSTART:20261228T020000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Yellowjackets - 4x06 - TBA
+UID:NzbDrone_episode_22033
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Prime Video
+DESCRIPTION:Episode 6
+DTEND:20261230T085500Z
+DTSTAMP:20261205T040001Z
+DTSTART:20261230T080000Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Beast Games - 3x06 - Episode 6
+UID:NzbDrone_episode_22234
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Prime Video
+DESCRIPTION:Episode 7
+DTEND:20261230T095000Z
+DTSTAMP:20261205T040001Z
+DTSTART:20261230T085500Z
+SEQUENCE:0
+STATUS:TENTATIVE
+SUMMARY:Beast Games - 3x07 - Episode 7
+UID:NzbDrone_episode_22235
+END:VEVENT
+END:VCALENDAR
